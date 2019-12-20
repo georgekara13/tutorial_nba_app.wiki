@@ -6,4 +6,4 @@
   <li>$ npm start - starts local server in port 3000</li>
 </ul>
 
-<h3><b>Please note that this website is designed to be viewed in responsive mode (iphones, androids etc).</b></h3>
+<h3>Please note that this website is designed to be viewed in responsive mode (iphones, androids etc).</h3>
